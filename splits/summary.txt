@@ -1,0 +1,9 @@
+images: 54305
+classes: 38
+images with a leaf ID in leaf-map.json: 41111
+merges from leaf IDs: 33825
+merges from identical files (MD5): 14
+merges from identical perceptual hashes (dHash): 5
+groups: 20461 (largest has 66 images, 7276 groups have 2+ images)
+train / val / test images: 32436 / 10909 / 10960
+seed: 42

@@ -1,0 +1,16 @@
+true,predicted,count
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,99
+Grape___Black_rot,Grape___Esca_(Black_Measles),87
+Raspberry___healthy,"Pepper,_bell___healthy",65
+Tomato___Late_blight,Potato___Late_blight,59
+"Pepper,_bell___healthy",Soybean___healthy,50
+Tomato___Early_blight,Tomato___Late_blight,42
+Apple___Apple_scab,Apple___Black_rot,32
+Tomato___Spider_mites Two-spotted_spider_mite,Tomato___Target_Spot,30
+Apple___Cedar_apple_rust,Cherry_(including_sour)___Powdery_mildew,24
+Corn_(maize)___Common_rust_,Corn_(maize)___Northern_Leaf_Blight,22
+Potato___Late_blight,Tomato___Late_blight,20
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Bacterial_spot,20
+Grape___Esca_(Black_Measles),Grape___Black_rot,19
+Grape___Leaf_blight_(Isariopsis_Leaf_Spot),Grape___Black_rot,19
+"Pepper,_bell___healthy",Cherry_(including_sour)___healthy,18
